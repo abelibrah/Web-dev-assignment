@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mastering JavaScript Fundamentals</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Mastering JavaScript Fundamentals</h1>
+    <p>Variables • Functions • Loops • DOM</p>
+    <button id="btnDarkMode">🌗 Toggle Dark Mode</button>
+    <button id="btnAddNote">➕ Add Note</button>
+  </header>
+
+  <!-- Part 1: Basics -->
+  <section>
+    <h2>Part 1: Basics</h2>
+    <form id="basicForm">
+      <input id="nameInput" type="text" placeholder="Enter name" />
+      <input id="ageInput" type="number" placeholder="Enter age" />
+      <button type="submit">Check</button>
+    </form>
+    <p id="greeting"></p>
+  </section>
+
+  <!-- Part 2: Functions -->
+  <section>
+    <h2>Part 2: Functions</h2>
+    <input id="pricesInput" type="text" placeholder="100, 200, 300" />
+    <input id="taxInput" type="number" step="0.01" placeholder="0.16" />
+    <button id="btnCalc">Calculate Total</button>
+    <p id="totalDisplay"></p>
+
+    <input id="rawNameInput" type="text" placeholder="aBeL iBRaH" />
+    <button id="btnFormat">Format Name</button>
+    <p id="formatDisplay"></p>
+  </section>
+
+  <!-- Part 3: Loops -->
+  <section>
+    <h2>Part 3: Loops</h2>
+    <button id="btnGenerate">Generate Task List</button>
+    <ul id="taskList"></ul>
+
+    <input id="countdownStart" type="number" placeholder="5" />
+    <button id="btnCountdown">Start Countdown</button>
+    <p id="countdownDisplay"></p>
+  </section>
+
+  <!-- Part 4: DOM -->
+  <section id="part4">
+    <h2>Part 4: DOM</h2>
+    <p>Try toggling dark mode or adding notes dynamically.</p>
+  </section>
+</body>
+</html>
